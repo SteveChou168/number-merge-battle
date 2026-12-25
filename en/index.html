@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Number Merge Battle | A two-player number merge game with traps for Android</title>
+<meta name="description" content="Drop, merge, trap. Two-player number battles on one phone, over Wi-Fi or online, plus 30 stages and a daily challenge. Play a match right on this page.">
+<link rel="canonical" href="https://stevechou168.github.io/number-merge-battle/en/">
+<link rel="alternate" hreflang="zh-Hant" href="https://stevechou168.github.io/number-merge-battle/">
+<link rel="alternate" hreflang="en" href="https://stevechou168.github.io/number-merge-battle/en/">
+<link rel="alternate" hreflang="x-default" href="https://stevechou168.github.io/number-merge-battle/en/">
+<meta name="theme-color" content="#1a0f4a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Number Merge Battle | A two-player number merge game with traps for Android">
+<meta property="og:description" content="Drop, merge, trap. Two-player number battles on one phone, over Wi-Fi or online, plus 30 stages and a daily challenge. Play a match right on this page.">
+<meta property="og:url" content="https://stevechou168.github.io/number-merge-battle/en/">
+<meta property="og:image" content="https://stevechou168.github.io/number-merge-battle/assets/og_en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" sizes="32x32" href="../assets/icon-32.png">
+<link rel="icon" sizes="192x192" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../site.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"MobileApplication","name":"Number Merge Battle","operatingSystem":"Android 7.0+","applicationCategory":"GameApplication","description":"Drop, merge, trap. Two-player number battles on one phone, over Wi-Fi or online, plus 30 stages and a daily challenge. Play a match right on this page.","url":"https://stevechou168.github.io/number-merge-battle/en/","image":"https://stevechou168.github.io/number-merge-battle/assets/icon-192.png","installUrl":"https://play.google.com/store/apps/details?id=com.tdc.number","inLanguage":["zh-Hant","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Perpetual Motion Creative Studio","url":"https://stevechou168.github.io/"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Number Merge Battle free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is free to download, has no in-app purchases, and needs no account."}},{"@type":"Question","name":"How do you play?","acceptedAnswer":{"@type":"Answer","text":"Aim, let go, and the number drops. Two equal numbers that touch merge into a bigger one. In a battle, a full energy bar gives you a trap card. Tap it to throw it at your rival."}},{"@type":"Question","name":"How do you win?","acceptedAnswer":{"@type":"Answer","text":"In Number Evolution, reach the target number first or make your rival stack past the danger line. In Number Storm, score more in 90 seconds."}},{"@type":"Question","name":"Can two people play?","acceptedAnswer":{"@type":"Answer","text":"Yes. Share one phone side by side or face to face, use two phones on the same Wi-Fi, or play online with a random match or a 6-character room code."}},{"@type":"Question","name":"Does it work offline?","acceptedAnswer":{"@type":"Answer","text":"The campaign, bot matches and one-phone battles need no connection. Online battles, leaderboards and video ads do."}},{"@type":"Question","name":"Does it have ads?","acceptedAnswer":{"@type":"Answer","text":"There is a banner at the bottom of the home screen and the campaign map. Video ads play only when you choose them, for example to unlock a look early."}},{"@type":"Question","name":"Can strangers chat with me online?","acceptedAnswer":{"@type":"Answer","text":"No. Online players can only send preset emotes. There is no text chat, and you never enter a nickname."}},{"@type":"Question","name":"Which phones and languages are supported?","acceptedAnswer":{"@type":"Answer","text":"Android 7.0 or later, in English and Chinese. The game is meant for ages 13 and up."}}]}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="#main"><img src="../assets/icon.webp" alt="" width="40" height="40"><span>Number Merge Battle</span></a>
+  <nav><a href="#film">Trailer</a><a href="#traps">Traps</a><a href="#modes">Modes</a><a href="#worlds">Campaign</a><a href="#looks">Looks</a><a href="#faq">FAQ</a></nav>
+  <details class="menu"><summary>Menu</summary><div><a href="#film">Trailer</a><a href="#traps">Traps</a><a href="#modes">Modes</a><a href="#worlds">Campaign</a><a href="#looks">Looks</a><a href="#faq">FAQ</a></div></details>
+  <button class="sound" id="sound" type="button" aria-pressed="false">♪ Play music</button>
+  <a class="lang" href="../" lang="zh-Hant" hreflang="zh-Hant">中文</a>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="hero__copy">
+    <h1><span>Drop. Merge.</span> <span>Trap.</span></h1>
+    <p>Play a match right here. First to make 128 wins.</p><a class="get " href="https://play.google.com/store/apps/details?id=com.tdc.number&amp;hl=en">Get it free on Google Play</a><small>Android 7.0 or later, no account needed</small>
+  </div>
+  <div class="duel" id="duel">
+    <div class="mine">
+      <div class="board" id="mine" tabindex="0" role="application" aria-label="Your board. Left and right arrows to aim, space to drop, 1 and 2 to throw traps."><canvas></canvas><p class="hint" id="hint">Drag to aim, let go to drop</p></div>
+      <div class="hand" id="hand"><button class="slot" type="button" data-id=""><i></i><img alt="" hidden><b></b></button><button class="slot" type="button" data-id=""><i></i><img alt="" hidden><b></b></button><p class="best">Best<b id="mybest">16</b></p></div>
+    </div>
+    <div class="theirs">
+      <div class="who"><img id="face" src="../assets/rival/tortoise.webp" alt=""><div><span id="round">Match 1 of 3</span><h2 id="foename">Rocky Tortoise</h2><p id="foesay">No rush. Take your time.</p></div></div>
+      <div class="board" id="theirs" role="img" aria-label="Your rival's board"><canvas></canvas></div>
+      <p class="best">Best<b id="foebest">16</b></p>
+    </div>
+  </div>
+  <p class="quiet" id="say" aria-live="polite"></p>
+  <div class="over" id="over" role="dialog" aria-labelledby="overh" hidden><img id="overart" src="../assets/win.webp" alt=""><div><h2 id="overh"></h2><p id="overp"></p><div class="over__go"><button class="plain" id="again" type="button"></button><a class="get " href="https://play.google.com/store/apps/details?id=com.tdc.number&amp;hl=en">Get it free on Google Play</a></div></div></div>
+</section>
+
+<section class="film" id="film">
+  <div class="intro"><h2>A battle in 30 seconds</h2><p>Throw a trap, turn it around, make a bigger number.</p></div>
+  <video id="trailer" controls preload="none" playsinline poster="../assets/film/en.webp" width="1280" height="720" aria-label="Number Merge Battle trailer"><source src="../assets/film/en.mp4" type="video/mp4"></video>
+</section>
+
+<section class="traps" id="traps">
+  <div class="traps__body">
+    <div class="traps__side">
+      <h2>15 traps to throw at them</h2><p>Merging charges your energy. A full bar gives you a trap, and you can hold two. Pick one to see what it does to a board.</p>
+      <ul id="traplist"><li><button type="button" data-id="stone" aria-pressed="false"><img src="../assets/trap/stone.webp" alt="" width="120" height="120" loading="lazy"><span>Boulder</span></button></li><li><button type="button" data-id="bomb" aria-pressed="false"><img src="../assets/trap/bomb.webp" alt="" width="120" height="120" loading="lazy"><span>Bomb</span></button></li><li><button type="button" data-id="rain" aria-pressed="false"><img src="../assets/trap/rain.webp" alt="" width="120" height="120" loading="lazy"><span>Number Rain</span></button></li><li><button type="button" data-id="freeze" aria-pressed="false"><img src="../assets/trap/freeze.webp" alt="" width="120" height="120" loading="lazy"><span>Freeze</span></button></li><li><button type="button" data-id="dino" aria-pressed="false"><img src="../assets/trap/dino.webp" alt="" width="120" height="120" loading="lazy"><span>Dino Stampede</span></button></li><li><button type="button" data-id="mirror" aria-pressed="false"><img src="../assets/trap/mirror.webp" alt="" width="120" height="120" loading="lazy"><span>Mirror World</span></button></li><li><button type="button" data-id="mono" aria-pressed="false"><img src="../assets/trap/mono.webp" alt="" width="120" height="120" loading="lazy"><span>Mono World</span></button></li><li><button type="button" data-id="pause" aria-pressed="false"><img src="../assets/trap/pause.webp" alt="" width="120" height="120" loading="lazy"><span>World Pause</span></button></li><li><button type="button" data-id="wind" aria-pressed="false"><img src="../assets/trap/wind.webp" alt="" width="120" height="120" loading="lazy"><span>Tornado</span></button></li><li><button type="button" data-id="tsunami" aria-pressed="false"><img src="../assets/trap/tsunami.webp" alt="" width="120" height="120" loading="lazy"><span>Tsunami</span></button></li><li><button type="button" data-id="monkey" aria-pressed="false"><img src="../assets/trap/monkey.webp" alt="" width="120" height="120" loading="lazy"><span>Monkey Gift</span></button></li><li><button type="button" data-id="pets" aria-pressed="false"><img src="../assets/trap/pets.webp" alt="" width="120" height="120" loading="lazy"><span>Cats &amp; Dogs</span></button></li><li><button type="button" data-id="beasts" aria-pressed="false"><img src="../assets/trap/beasts.webp" alt="" width="120" height="120" loading="lazy"><span>Wild Beasts</span></button></li><li><button type="button" data-id="fruit" aria-pressed="false"><img src="../assets/trap/fruit.webp" alt="" width="120" height="120" loading="lazy"><span>Fruit World</span></button></li><li><button type="button" data-id="funny" aria-pressed="false"><img src="../assets/trap/funny.webp" alt="" width="120" height="120" loading="lazy"><span>Funny World</span></button></li></ul>
+    </div>
+    <div class="traps__show">
+      <div class="board" id="labboard" role="img" aria-label="Demonstration board"><canvas></canvas></div>
+      <p aria-live="polite"><b id="trapname">Boulder</b><span id="trapdoes">Drops several boulders that take up the board.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="modes" id="modes">
+  <h2>Two rule sets, four ways to meet</h2>
+  <div class="rules"><article class="rule rule--merge"><div><h3>Number Evolution</h3><p>Steady blocks and no clock. Reach the target number first, or make your rival overflow.</p></div><img src="../assets/shot/en_merge.webp" alt="Number Evolution" width="560" height="1201" loading="lazy"></article><article class="rule rule--storm"><div><h3>Number Storm</h3><p>Rolling balls and only 90 seconds. When the storm hits, points double.</p></div><img src="../assets/shot/en_storm.webp" alt="Number Storm" width="560" height="1201" loading="lazy"></article></div>
+  <h3 class="duo">Bring someone</h3>
+  <ul class="ways"><li><div class="way way--side" aria-hidden="true"><i></i><i></i></div><p>One phone, side by side</p></li><li><div class="way way--face" aria-hidden="true"><i></i><i></i></div><p>One phone, face to face</p></li><li><div class="way way--wifi" aria-hidden="true"><i></i><i></i></div><p>Two phones on the same Wi-Fi</p></li><li><div class="way way--net" aria-hidden="true"><i></i><i></i></div><p>Online, matched at random or with a 6-character room code</p></li></ul>
+  <p class="solo">Nobody around? The bot has three difficulty levels.</p>
+</section>
+
+<section class="worlds" id="worlds">
+  <div class="intro"><h2>Six worlds, 30 stages</h2><p>A boss waits at the end of every world, and a nightmare run opens after the last. Get there to see who is in the shadows.</p></div>
+  <ol tabindex="0" aria-label="Six worlds, 30 stages"><li style="background-image:url(../assets/world/meadow.webp)"><h3>Emerald Meadow</h3><img class="boss" src="../assets/boss/meadow.webp" alt="A boss not yet revealed" loading="lazy"><img class="mob" src="../assets/rival/meadow.webp" alt="Rainy Frog" loading="lazy"></li><li style="background-image:url(../assets/world/desert.webp)"><h3>Golden Desert</h3><img class="boss" src="../assets/boss/desert.webp" alt="A boss not yet revealed" loading="lazy"><img class="mob" src="../assets/rival/desert.webp" alt="Desert Rex" loading="lazy"></li><li style="background-image:url(../assets/world/tundra.webp)"><h3>Frost Tundra</h3><img class="boss" src="../assets/boss/tundra.webp" alt="A boss not yet revealed" loading="lazy"><img class="mob" src="../assets/rival/tundra.webp" alt="Mirror Bear" loading="lazy"></li><li style="background-image:url(../assets/world/volcano.webp)"><h3>Lava Volcano</h3><img class="boss" src="../assets/boss/volcano.webp" alt="A boss not yet revealed" loading="lazy"><img class="mob" src="../assets/rival/volcano.webp" alt="Phantom Drake" loading="lazy"></li><li style="background-image:url(../assets/world/abyss.webp)"><h3>Abyssal Temple</h3><img class="boss" src="../assets/boss/abyss.webp" alt="A boss not yet revealed" loading="lazy"><img class="mob" src="../assets/rival/abyss.webp" alt="Inky Kraken" loading="lazy"></li><li style="background-image:url(../assets/world/cosmos.webp)"><h3>Starcore Cosmos</h3><img class="boss" src="../assets/boss/cosmos.webp" alt="A boss not yet revealed" loading="lazy"><img class="mob" src="../assets/rival/cosmos.webp" alt="Mecha Bot" loading="lazy"></li></ol>
+</section>
+
+<section class="looks" id="looks">
+  <div class="intro"><h2>Dress up your numbers</h2><p>Pick a set and the board at the top of the page wears it too.</p></div>
+  <canvas id="lookrow" role="img" aria-label="2 – 512"></canvas>
+  <ul><li><button type="button" data-id="candy" data-how="Yours from the start" aria-pressed="true">Classic Candy</button></li><li><button type="button" data-id="neon" data-how="Collect 10 campaign stars" aria-pressed="false">Neon Cyber</button></li><li><button type="button" data-id="crystal" data-how="Collect 30 campaign stars" aria-pressed="false">Polar Crystal</button></li><li><button type="button" data-id="magma" data-how="Collect 60 campaign stars" aria-pressed="false">Hot Magma</button></li><li><button type="button" data-id="royal" data-how="Collect 90 campaign stars" aria-pressed="false">Golden King</button></li><li><button type="button" data-id="pets" data-how="Clear the daily challenge on 3 days" aria-pressed="false">Cute Pets</button></li><li><button type="button" data-id="fruit" data-how="Clear the daily challenge on 7 days" aria-pressed="false">Fresh Fruit</button></li><li><button type="button" data-id="funny" data-how="Clear the daily challenge on 14 days" aria-pressed="false">Funny Faces</button></li><li><button type="button" data-id="beasts" data-how="Clear the daily challenge on 21 days" aria-pressed="false">Wild Kingdom</button></li></ul>
+  <p class="how"><b id="lookhow" aria-live="polite">Yours from the start</b> <a id="lookon" href="#main" hidden>The board up top is wearing it. Go play a match</a></p>
+  <small>You can also choose to watch a video to unlock the picture sets early.</small>
+</section>
+
+<section class="daily">
+  <div><h2>A new rule every day</h2><p>Everyone plays the same challenge. Win gold, silver or bronze, then see how many players you beat on the global leaderboard.</p></div>
+  <img src="../assets/shot/en_daily.webp" alt="Daily challenge result screen" width="560" height="1201" loading="lazy"><img src="../assets/shot/en_board.webp" alt="Daily leaderboard screen" width="560" height="1201" loading="lazy">
+</section>
+
+<section class="faq" id="faq">
+  <h2>FAQ</h2>
+  <div><details open><summary>Is Number Merge Battle free?</summary><p>Yes. It is free to download, has no in-app purchases, and needs no account.</p></details><details><summary>How do you play?</summary><p>Aim, let go, and the number drops. Two equal numbers that touch merge into a bigger one. In a battle, a full energy bar gives you a trap card. Tap it to throw it at your rival.</p></details><details><summary>How do you win?</summary><p>In Number Evolution, reach the target number first or make your rival stack past the danger line. In Number Storm, score more in 90 seconds.</p></details><details><summary>Can two people play?</summary><p>Yes. Share one phone side by side or face to face, use two phones on the same Wi-Fi, or play online with a random match or a 6-character room code.</p></details><details><summary>Does it work offline?</summary><p>The campaign, bot matches and one-phone battles need no connection. Online battles, leaderboards and video ads do.</p></details><details><summary>Does it have ads?</summary><p>There is a banner at the bottom of the home screen and the campaign map. Video ads play only when you choose them, for example to unlock a look early.</p></details><details><summary>Can strangers chat with me online?</summary><p>No. Online players can only send preset emotes. There is no text chat, and you never enter a nickname.</p></details><details><summary>Which phones and languages are supported?</summary><p>Android 7.0 or later, in English and Chinese. The game is meant for ages 13 and up.</p></details></div>
+</section>
+
+<section class="end">
+  <div><h2>Next match, you throw first</h2><p>Download it free and find someone to beat.</p><a class="get " href="https://play.google.com/store/apps/details?id=com.tdc.number&amp;hl=en">Get it free on Google Play</a></div>
+  <img src="../assets/win.webp" alt="" width="503" height="640" loading="lazy">
+</section>
+</main>
+<footer>
+  <div><b>More games from the studio</b><a href="https://stevechou168.github.io/math-arcade/en/">Math Arcade</a><a href="https://stevechou168.github.io/cyber-spinner/">Cyber Spinner</a></div>
+  <div><a href="https://stevechou168.github.io/">Perpetual Motion Creative Studio</a><a href="https://stevechou168.github.io/privacy-policy.html">Privacy policy</a><a href="../" lang="zh-Hant">中文</a></div>
+  <small>Google Play is a trademark of Google LLC.</small>
+</footer>
+<div class="dock"><a class="get get--dock" href="https://play.google.com/store/apps/details?id=com.tdc.number&amp;hl=en">Get it free</a></div>
+<script id="copy" type="application/json">{"t":{"hint":"Drag to aim, let go to drop","round":"Match {n} of 3","throwIt":"Throw {t}","empty":"Empty trap slot. Merge numbers to charge it","incoming":"{t}, incoming!","ouch":"Hey!","winH":"You beat {r}","winP":["You made 128 first.","Your rival's board overflowed."],"allH":"Three wins in a row!","allP":"The game has 30 stages, all 15 traps, and room for a friend.","loseH":"You lost this one","loseP":["Your rival made 128 first. Throw your traps sooner.","Your stack crossed the danger line. Merge the small ones before you build up."],"retry":"Try again","nextUp":"Next: {r}","replay":"Start over"},"sound":["♪ Play music","♪ Stop music"],"danger":"Danger {s} s","charge":"Energy","assets":"../assets/","traps":{"stone":["Boulder","Drops several boulders that take up the board."],"bomb":["Bomb","After a countdown, blasts the whole stack upward."],"rain":["Number Rain","Rains numbers and a few boulders."],"freeze":["Freeze","Freezes some pieces so they cannot merge for a while."],"dino":["Dino Stampede","A dinosaur blocks the view, then leaves a boulder and numbers."],"mirror":["Mirror World","Turns the whole board upside down."],"mono":["Mono World","Takes every color away. Only the numbers are left."],"pause":["World Pause","Stops the board. When it returns, some pieces are stone."],"wind":["Tornado","A crosswind shifts the whole stack."],"tsunami":["Tsunami","A wave sweeps across the board."],"monkey":["Monkey Gift","Sends your largest number to your rival."],"pets":["Cats & Dogs","Numbers become cats and dogs. Match the faces to merge."],"beasts":["Wild Beasts","Numbers become wild beasts. Match the faces to merge."],"fruit":["Fruit World","Numbers become fruit. Match the kinds to merge."],"funny":["Funny World","Numbers become funny faces. Match them to merge."]},"rivals":[{"id":"tortoise","arena":"candy","song":"meadow","pace":2,"slop":230,"traps":["stone","freeze","mono"],"name":"Rocky Tortoise","hello":"No rush. Take your time."},{"id":"camel","arena":"starcore","song":"desert","pace":1.6,"slop":150,"traps":["bomb","wind","pets","mirror"],"name":"Bomber Camel","hello":"Careful, this one goes off."},{"id":"penguin","arena":"beastrealm","song":"tundra","pace":1.35,"slop":90,"traps":["freeze","tsunami","rain","mirror","fruit"],"name":"Ice Penguin","hello":"Watch your step!"}]}</script>
+<script src="../site.js" defer></script>
+</body>
+</html>

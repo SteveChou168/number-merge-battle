@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>數字合成對戰官網｜合成數字、丟陷阱的 Android 雙人益智遊戲</title>
+<meta name="description" content="掉落、合成、丟陷阱。同機、Wi-Fi、線上雙人對戰，30 關闖關與每日挑戰。官網首頁直接玩一場，Android 免費下載。">
+<link rel="canonical" href="https://stevechou168.github.io/number-merge-battle/">
+<link rel="alternate" hreflang="zh-Hant" href="https://stevechou168.github.io/number-merge-battle/">
+<link rel="alternate" hreflang="en" href="https://stevechou168.github.io/number-merge-battle/en/">
+<link rel="alternate" hreflang="x-default" href="https://stevechou168.github.io/number-merge-battle/en/">
+<meta name="theme-color" content="#1a0f4a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="數字合成對戰官網｜合成數字、丟陷阱的 Android 雙人益智遊戲">
+<meta property="og:description" content="掉落、合成、丟陷阱。同機、Wi-Fi、線上雙人對戰，30 關闖關與每日挑戰。官網首頁直接玩一場，Android 免費下載。">
+<meta property="og:url" content="https://stevechou168.github.io/number-merge-battle/">
+<meta property="og:image" content="https://stevechou168.github.io/number-merge-battle/assets/og_zh.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" sizes="32x32" href="assets/icon-32.png">
+<link rel="icon" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"MobileApplication","name":"數字合成對戰","operatingSystem":"Android 7.0+","applicationCategory":"GameApplication","description":"掉落、合成、丟陷阱。同機、Wi-Fi、線上雙人對戰，30 關闖關與每日挑戰。官網首頁直接玩一場，Android 免費下載。","url":"https://stevechou168.github.io/number-merge-battle/","image":"https://stevechou168.github.io/number-merge-battle/assets/icon-192.png","installUrl":"https://play.google.com/store/apps/details?id=com.tdc.number","inLanguage":["zh-Hant","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"永動創意工作室","url":"https://stevechou168.github.io/"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"數字合成對戰要付費嗎？","acceptedAnswer":{"@type":"Answer","text":"免費下載，沒有內購，也不需要帳號。"}},{"@type":"Question","name":"怎麼玩？","acceptedAnswer":{"@type":"Answer","text":"瞄準、放開，讓數字掉下去。兩個一樣的數字碰在一起就合成更大的。對戰時集滿能量會拿到陷阱卡，點一下就丟給對手。"}},{"@type":"Question","name":"怎樣算贏？","acceptedAnswer":{"@type":"Answer","text":"數字進化是先合出目標數字，或讓對手疊過危險線。數字風暴是 90 秒內比分數。"}},{"@type":"Question","name":"可以兩個人玩嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。同一支手機並肩或對坐，兩支手機連同一個 Wi-Fi，或線上隨機配對、用 6 碼房號約朋友。"}},{"@type":"Question","name":"沒有網路能玩嗎？","acceptedAnswer":{"@type":"Answer","text":"闖關、打機器人和同機對戰都不用網路。線上對戰、排行榜和廣告影片需要連線。"}},{"@type":"Question","name":"有廣告嗎？","acceptedAnswer":{"@type":"Answer","text":"首頁和闖關地圖底部有橫幅。影片廣告只在你自己選擇時播放，例如提早解鎖造型。"}},{"@type":"Question","name":"線上對戰會收到別人的訊息嗎？","acceptedAnswer":{"@type":"Answer","text":"不會。線上只能送內建的表情，不能打字，也不用取名字。"}},{"@type":"Question","name":"支援哪些手機和語言？","acceptedAnswer":{"@type":"Answer","text":"Android 7.0 以上，中文和英文。目標對象是 13 歲以上。"}}]}]</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="bar">
+  <a class="brand" href="#main"><img src="assets/icon.webp" alt="" width="40" height="40"><span>數字合成對戰</span></a>
+  <nav><a href="#film">影片</a><a href="#traps">陷阱</a><a href="#modes">玩法</a><a href="#worlds">闖關</a><a href="#looks">造型</a><a href="#faq">常見問題</a></nav>
+  <details class="menu"><summary>選單</summary><div><a href="#film">影片</a><a href="#traps">陷阱</a><a href="#modes">玩法</a><a href="#worlds">闖關</a><a href="#looks">造型</a><a href="#faq">常見問題</a></div></details>
+  <button class="sound" id="sound" type="button" aria-pressed="false">♪ 開音樂</button>
+  <a class="lang" href="en/" lang="en" hreflang="en">English</a>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="hero__copy">
+    <h1><span>掉落、合成、</span><span>丟陷阱。</span></h1>
+    <p>這裡就能打一場，先合出 128 就贏。</p><a class="get " href="https://play.google.com/store/apps/details?id=com.tdc.number&amp;hl=zh-TW">到 Google Play 免費下載</a><small>Android 7.0 以上，不需帳號</small>
+  </div>
+  <div class="duel" id="duel">
+    <div class="mine">
+      <div class="board" id="mine" tabindex="0" role="application" aria-label="你的棋盤。左右鍵瞄準，空白鍵投放，1 和 2 丟陷阱。"><canvas></canvas><p class="hint" id="hint">左右拖曳瞄準，放開投放</p></div>
+      <div class="hand" id="hand"><button class="slot" type="button" data-id=""><i></i><img alt="" hidden><b></b></button><button class="slot" type="button" data-id=""><i></i><img alt="" hidden><b></b></button><p class="best">最大<b id="mybest">16</b></p></div>
+    </div>
+    <div class="theirs">
+      <div class="who"><img id="face" src="assets/rival/tortoise.webp" alt=""><div><span id="round">第 1 場，共 3 場</span><h2 id="foename">慢吞石龜</h2><p id="foesay">慢慢來，我不急。</p></div></div>
+      <div class="board" id="theirs" role="img" aria-label="對手的棋盤"><canvas></canvas></div>
+      <p class="best">最大<b id="foebest">16</b></p>
+    </div>
+  </div>
+  <p class="quiet" id="say" aria-live="polite"></p>
+  <div class="over" id="over" role="dialog" aria-labelledby="overh" hidden><img id="overart" src="assets/win.webp" alt=""><div><h2 id="overh"></h2><p id="overp"></p><div class="over__go"><button class="plain" id="again" type="button"></button><a class="get " href="https://play.google.com/store/apps/details?id=com.tdc.number&amp;hl=zh-TW">到 Google Play 免費下載</a></div></div></div>
+</section>
+
+<section class="film" id="film">
+  <div class="intro"><h2>30 秒看對戰</h2><p>丟陷阱、反超、合出更大的數字。</p></div>
+  <video id="trailer" controls preload="none" playsinline poster="assets/film/zh.webp" width="1280" height="720" aria-label="數字合成對戰宣傳影片"><source src="assets/film/zh.mp4" type="video/mp4"></video>
+</section>
+
+<section class="traps" id="traps">
+  <div class="traps__body">
+    <div class="traps__side">
+      <h2>15 種陷阱，丟到對手頭上</h2><p>合成數字集滿能量就拿到一張，最多留兩張。點一張，看看被丟中會怎樣。</p>
+      <ul id="traplist"><li><button type="button" data-id="stone" aria-pressed="false"><img src="assets/trap/stone.webp" alt="" width="120" height="120" loading="lazy"><span>頑石</span></button></li><li><button type="button" data-id="bomb" aria-pressed="false"><img src="assets/trap/bomb.webp" alt="" width="120" height="120" loading="lazy"><span>炸彈</span></button></li><li><button type="button" data-id="rain" aria-pressed="false"><img src="assets/trap/rain.webp" alt="" width="120" height="120" loading="lazy"><span>數字暴雨</span></button></li><li><button type="button" data-id="freeze" aria-pressed="false"><img src="assets/trap/freeze.webp" alt="" width="120" height="120" loading="lazy"><span>冰凍</span></button></li><li><button type="button" data-id="dino" aria-pressed="false"><img src="assets/trap/dino.webp" alt="" width="120" height="120" loading="lazy"><span>恐龍來襲</span></button></li><li><button type="button" data-id="mirror" aria-pressed="false"><img src="assets/trap/mirror.webp" alt="" width="120" height="120" loading="lazy"><span>鏡像世界</span></button></li><li><button type="button" data-id="mono" aria-pressed="false"><img src="assets/trap/mono.webp" alt="" width="120" height="120" loading="lazy"><span>黑白世界</span></button></li><li><button type="button" data-id="pause" aria-pressed="false"><img src="assets/trap/pause.webp" alt="" width="120" height="120" loading="lazy"><span>世界暫停</span></button></li><li><button type="button" data-id="wind" aria-pressed="false"><img src="assets/trap/wind.webp" alt="" width="120" height="120" loading="lazy"><span>龍捲風</span></button></li><li><button type="button" data-id="tsunami" aria-pressed="false"><img src="assets/trap/tsunami.webp" alt="" width="120" height="120" loading="lazy"><span>大海嘯</span></button></li><li><button type="button" data-id="monkey" aria-pressed="false"><img src="assets/trap/monkey.webp" alt="" width="120" height="120" loading="lazy"><span>猴子獻禮</span></button></li><li><button type="button" data-id="pets" aria-pressed="false"><img src="assets/trap/pets.webp" alt="" width="120" height="120" loading="lazy"><span>貓狗世界</span></button></li><li><button type="button" data-id="beasts" aria-pressed="false"><img src="assets/trap/beasts.webp" alt="" width="120" height="120" loading="lazy"><span>猛獸世界</span></button></li><li><button type="button" data-id="fruit" aria-pressed="false"><img src="assets/trap/fruit.webp" alt="" width="120" height="120" loading="lazy"><span>水果世界</span></button></li><li><button type="button" data-id="funny" aria-pressed="false"><img src="assets/trap/funny.webp" alt="" width="120" height="120" loading="lazy"><span>搞笑世界</span></button></li></ul>
+    </div>
+    <div class="traps__show">
+      <div class="board" id="labboard" role="img" aria-label="示範棋盤"><canvas></canvas></div>
+      <p aria-live="polite"><b id="trapname">頑石</b><span id="trapdoes">落下數顆頑石，佔住棋盤。</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="modes" id="modes">
+  <h2>兩種規則，四種約戰</h2>
+  <div class="rules"><article class="rule rule--merge"><div><h3>數字進化</h3><p>方塊一層層疊，沒有時間壓力。先合出目標數字，或讓對手疊爆。</p></div><img src="assets/shot/zh_merge.webp" alt="數字進化" width="560" height="1201" loading="lazy"></article><article class="rule rule--storm"><div><h3>數字風暴</h3><p>數字變成球滿場滾，只有 90 秒。風暴一來，分數加倍。</p></div><img src="assets/shot/zh_storm.webp" alt="數字風暴" width="560" height="1201" loading="lazy"></article></div>
+  <h3 class="duo">找人來一場</h3>
+  <ul class="ways"><li><div class="way way--side" aria-hidden="true"><i></i><i></i></div><p>同一支手機，並肩</p></li><li><div class="way way--face" aria-hidden="true"><i></i><i></i></div><p>同一支手機，對坐</p></li><li><div class="way way--wifi" aria-hidden="true"><i></i><i></i></div><p>兩支手機，同 Wi-Fi</p></li><li><div class="way way--net" aria-hidden="true"><i></i><i></i></div><p>線上隨機，或用 6 碼房號約朋友</p></li></ul>
+  <p class="solo">沒人陪也能打：機器人有三種難度。</p>
+</section>
+
+<section class="worlds" id="worlds">
+  <div class="intro"><h2>六個世界，30 關</h2><p>每個世界的盡頭都有魔王，全破還有噩夢難度。陰影裡是誰，打到了就知道。</p></div>
+  <ol tabindex="0" aria-label="六個世界，30 關"><li style="background-image:url(assets/world/meadow.webp)"><h3>翡翠草原</h3><img class="boss" src="assets/boss/meadow.webp" alt="還沒現身的魔王" loading="lazy"><img class="mob" src="assets/rival/meadow.webp" alt="暴雨蛙蛙" loading="lazy"></li><li style="background-image:url(assets/world/desert.webp)"><h3>黃金沙漠</h3><img class="boss" src="assets/boss/desert.webp" alt="還沒現身的魔王" loading="lazy"><img class="mob" src="assets/rival/desert.webp" alt="沙漠暴龍" loading="lazy"></li><li style="background-image:url(assets/world/tundra.webp)"><h3>冰晶雪原</h3><img class="boss" src="assets/boss/tundra.webp" alt="還沒現身的魔王" loading="lazy"><img class="mob" src="assets/rival/tundra.webp" alt="鏡面白熊" loading="lazy"></li><li style="background-image:url(assets/world/volcano.webp)"><h3>熔岩火山</h3><img class="boss" src="assets/boss/volcano.webp" alt="還沒現身的魔王" loading="lazy"><img class="mob" src="assets/rival/volcano.webp" alt="幻影小龍" loading="lazy"></li><li style="background-image:url(assets/world/abyss.webp)"><h3>深海神殿</h3><img class="boss" src="assets/boss/abyss.webp" alt="還沒現身的魔王" loading="lazy"><img class="mob" src="assets/rival/abyss.webp" alt="墨汁章魚" loading="lazy"></li><li style="background-image:url(assets/world/cosmos.webp)"><h3>星核宇宙</h3><img class="boss" src="assets/boss/cosmos.webp" alt="還沒現身的魔王" loading="lazy"><img class="mob" src="assets/rival/cosmos.webp" alt="脈衝機兵" loading="lazy"></li></ol>
+</section>
+
+<section class="looks" id="looks">
+  <div class="intro"><h2>換一身造型再上場</h2><p>點一套，最上面的對戰棋盤也會跟著換。</p></div>
+  <canvas id="lookrow" role="img" aria-label="2 – 512"></canvas>
+  <ul><li><button type="button" data-id="candy" data-how="一開始就有" aria-pressed="true">經典糖果</button></li><li><button type="button" data-id="neon" data-how="闖關集滿 10 顆星" aria-pressed="false">霓虹賽博</button></li><li><button type="button" data-id="crystal" data-how="闖關集滿 30 顆星" aria-pressed="false">極地水晶</button></li><li><button type="button" data-id="magma" data-how="闖關集滿 60 顆星" aria-pressed="false">炙熱熔岩</button></li><li><button type="button" data-id="royal" data-how="闖關集滿 90 顆星" aria-pressed="false">黃金王者</button></li><li><button type="button" data-id="pets" data-how="通過每日挑戰 3 天" aria-pressed="false">貓狗萌寵</button></li><li><button type="button" data-id="fruit" data-how="通過每日挑戰 7 天" aria-pressed="false">繽紛水果</button></li><li><button type="button" data-id="funny" data-how="通過每日挑戰 14 天" aria-pressed="false">爆笑表情</button></li><li><button type="button" data-id="beasts" data-how="通過每日挑戰 21 天" aria-pressed="false">猛獸王國</button></li></ul>
+  <p class="how"><b id="lookhow" aria-live="polite">一開始就有</b> <a id="lookon" href="#main" hidden>最上面的棋盤換好了，去打一場</a></p>
+  <small>圖案造型也可以自己選擇看影片提早解鎖。</small>
+</section>
+
+<section class="daily">
+  <div><h2>每天一個新規則</h2><p>所有人挑戰同一題，拿金銀銅牌，再到全球排行榜看自己贏過多少人。</p></div>
+  <img src="assets/shot/zh_daily.webp" alt="每日挑戰結算畫面" width="560" height="1201" loading="lazy"><img src="assets/shot/zh_board.webp" alt="每日排行榜畫面" width="560" height="1201" loading="lazy">
+</section>
+
+<section class="faq" id="faq">
+  <h2>常見問題</h2>
+  <div><details open><summary>數字合成對戰要付費嗎？</summary><p>免費下載，沒有內購，也不需要帳號。</p></details><details><summary>怎麼玩？</summary><p>瞄準、放開，讓數字掉下去。兩個一樣的數字碰在一起就合成更大的。對戰時集滿能量會拿到陷阱卡，點一下就丟給對手。</p></details><details><summary>怎樣算贏？</summary><p>數字進化是先合出目標數字，或讓對手疊過危險線。數字風暴是 90 秒內比分數。</p></details><details><summary>可以兩個人玩嗎？</summary><p>可以。同一支手機並肩或對坐，兩支手機連同一個 Wi-Fi，或線上隨機配對、用 6 碼房號約朋友。</p></details><details><summary>沒有網路能玩嗎？</summary><p>闖關、打機器人和同機對戰都不用網路。線上對戰、排行榜和廣告影片需要連線。</p></details><details><summary>有廣告嗎？</summary><p>首頁和闖關地圖底部有橫幅。影片廣告只在你自己選擇時播放，例如提早解鎖造型。</p></details><details><summary>線上對戰會收到別人的訊息嗎？</summary><p>不會。線上只能送內建的表情，不能打字，也不用取名字。</p></details><details><summary>支援哪些手機和語言？</summary><p>Android 7.0 以上，中文和英文。目標對象是 13 歲以上。</p></details></div>
+</section>
+
+<section class="end">
+  <div><h2>下一場，換你先丟</h2><p>免費下載，找個人來打一場。</p><a class="get " href="https://play.google.com/store/apps/details?id=com.tdc.number&amp;hl=zh-TW">到 Google Play 免費下載</a></div>
+  <img src="assets/win.webp" alt="" width="503" height="640" loading="lazy">
+</section>
+</main>
+<footer>
+  <div><b>同工作室的其他遊戲</b><a href="https://stevechou168.github.io/math-arcade/">數學遊樂園官網</a><a href="https://stevechou168.github.io/cyber-spinner/">Cyber Spinner 官網</a></div>
+  <div><a href="https://stevechou168.github.io/">永動創意工作室</a><a href="https://stevechou168.github.io/privacy-policy.html">隱私權政策</a><a href="en/" lang="en">English</a></div>
+  <small>Google Play 是 Google LLC 的商標。</small>
+</footer>
+<div class="dock"><a class="get get--dock" href="https://play.google.com/store/apps/details?id=com.tdc.number&amp;hl=zh-TW">免費下載</a></div>
+<script id="copy" type="application/json">{"t":{"hint":"左右拖曳瞄準，放開投放","round":"第 {n} 場，共 3 場","throwIt":"丟出{t}","empty":"陷阱卡空位，合成數字可以集能量","incoming":"{t}，接招！","ouch":"嗚哇！","winH":"你打贏了{r}","winP":["128 是你先合出來的。","對手的棋盤疊爆了。"],"allH":"三場全勝！","allP":"遊戲裡還有 30 關、15 種陷阱全開，也能找朋友來一場。","loseH":"這場輸了","loseP":["對手先合出 128 了。下次早點丟陷阱。","數字疊過危險線了。先把小的合掉再疊高。"],"retry":"再打一次","nextUp":"下一場：{r}","replay":"從頭再打"},"sound":["♪ 開音樂","♪ 關音樂"],"danger":"危險 {s} 秒","charge":"能量","assets":"assets/","traps":{"stone":["頑石","落下數顆頑石，佔住棋盤。"],"bomb":["炸彈","倒數後把整堆數字往上炸。"],"rain":["數字暴雨","連續落下數字與少量頑石。"],"freeze":["冰凍","凍住部分數字，暫時無法合成。"],"dino":["恐龍來襲","恐龍遮住棋盤，離開後落下頑石和數字。"],"mirror":["鏡像世界","整個棋盤上下顛倒。"],"mono":["黑白世界","顏色全部消失，只能看數字。"],"pause":["世界暫停","畫面停住，恢復時部分數字變成頑石。"],"wind":["龍捲風","橫風吹動整個堆疊。"],"tsunami":["大海嘯","海嘯從一側橫掃棋盤。"],"monkey":["猴子獻禮","把自己最大的數字送到對手棋盤。"],"pets":["貓狗世界","數字變成貓狗，認出同一隻才能合成。"],"beasts":["猛獸世界","數字變成猛獸，認出同一隻才能合成。"],"fruit":["水果世界","數字變成水果，認出同一種才能合成。"],"funny":["搞笑世界","數字變成表情，認出同一張才能合成。"]},"rivals":[{"id":"tortoise","arena":"candy","song":"meadow","pace":2,"slop":230,"traps":["stone","freeze","mono"],"name":"慢吞石龜","hello":"慢慢來，我不急。"},{"id":"camel","arena":"starcore","song":"desert","pace":1.6,"slop":150,"traps":["bomb","wind","pets","mirror"],"name":"炸彈駱駝","hello":"我這顆會爆喔。"},{"id":"penguin","arena":"beastrealm","song":"tundra","pace":1.35,"slop":90,"traps":["freeze","tsunami","rain","mirror","fruit"],"name":"冰塊企鵝","hello":"小心，很滑！"}]}</script>
+<script src="site.js" defer></script>
+</body>
+</html>
